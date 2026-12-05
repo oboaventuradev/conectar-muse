@@ -35,6 +35,14 @@ Só pela sua rede **Tailscale** · só com **chave** (senha não entra) · dá p
         └─────── resposta ────────┘
 ```
 
+## 🎁 Ainda não tem o Muse?
+
+```
+  ★ 1 BILHÃO DE TOKENS DO MUSE de presente ★
+```
+
+👉 Entre por **https://muse.ai/join** e, em até **48 horas**, resgate o código **`EXGGD5`** em **Configurações**.
+
 ## 1️⃣ Antes
 
 - Windows 10 ou 11, com acesso de **administrador**.
